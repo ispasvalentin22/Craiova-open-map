@@ -1,0 +1,63 @@
+﻿CRAIOVA CENTRU   /   PIAȚA MIHAI VITEAZUL
+Pilot 0.1.0   •   Proiect C++ pentru Unreal Engine 5.9   •   Windows x64
+
+Folderul CraiovaCentru conține sursele jocului și harta editabilă. Pentru un test
+fără instalarea motorului cere pachetul compilat CraiovaCentru-Win64.zip.
+
+PE PC-UL CARE COMPILEAZĂ
+
+1. Folosește Windows 11 x64 actualizat. Instalează Unreal Engine 5.9
+   din Epic Games Launcher, cu suportul pentru Windows.
+2. În Visual Studio Installer alege Visual Studio 2022 17.14 actualizat,
+   cu „Game development with C++”. Verifică să fie instalate MSVC v143
+   pentru x64/x86 (14.44.35211 sau o versiune 14.44 mai nouă) și
+   Windows 11 SDK 10.0.26100.0.
+3. Clonează proiectul sau extrage tot ZIP-ul într-un folder scurt,
+   de exemplu C:\Pilot.
+   Închide eventualele instanțe ale proiectului. Deschide folderul
+   CraiovaCentru, apoi dă dublu clic pe Windows.bat.
+
+   Scriptul caută C:\Program Files\Epic Games\UE_5.9.
+   Dacă ai instalat motorul în altă parte, deschide Command Prompt
+   în folderul cu Windows.bat și indică rădăcina instalării, de exemplu
+
+       Windows.bat "D:\Epic Games\UE_5.9"
+
+ALEGE UNA DINTRE OPȚIUNI
+
+1   Test pe PC-ul de dezvoltare
+    Compilează modulul C++ și pornește direct jocul în Unreal, prin -game.
+    Prima pornire poate dura mai mult pentru compilarea shaderelor.
+    Comenzile sunt în Testare.txt. Pentru editare, închide jocul și
+    deschide CraiovaCentru.uproject în UE 5.9.
+
+2   Creează arhiva de joc pentru altcineva
+    Poți alege direct 2. Scriptul compilează proiectul, pregătește
+    harta pentru Win64 în configurația Development și include utilitarele
+    pentru componentele necesare rulării. Apoi folosește Windows PowerShell
+    pentru a comprima întregul folder al jocului.
+    Fiecare rulare creează un folder nou în Rezultat. La final se deschide
+    folderul care conține CraiovaCentru-Win64.zip.
+
+    Înainte să trimiți jocul, extrage acel ZIP separat și deschide
+    CraiovaCentru.exe din rădăcina folderului Windows. Verifică dacă
+    vezi piața, dacă te poți mișca și dacă tastele 1, 2 și 3 schimbă locul.
+    Trimite testerului numai CraiovaCentru-Win64.zip printr-un link privat.
+    Nu trimite fișierul .exe separat, fiindcă are nevoie de celelalte fișiere.
+
+DACĂ APARE O EROARE
+
+• Verifică prima eroare de compilare din fereastra scriptului. Pentru
+  o problemă cu MSVC sau SDK, verifică versiunile din Visual Studio Installer.
+• Dacă doar comprimarea a eșuat, comprimă manual tot folderul indicat,
+  inclusiv subfolderele Engine și CraiovaCentru.
+• Dacă jocul merge în editor și lipsește ceva în varianta Win64,
+  păstrează mesajul de eroare și jurnalul din Saved\Logs, dacă există.
+
+Conținutul include harta, resursele native Unreal și codul de joc.
+Fișierele intermediare de import și utilitarul de conversie au rămas
+în proiectul original. Compilarea și rularea jocului au fost verificate
+pe macOS. Scriptul Windows și pachetul Win64 necesită verificare pe PC.
+
+Date cartografice © contribuitorii OpenStreetMap (ODbL)
+https://www.openstreetmap.org/copyright

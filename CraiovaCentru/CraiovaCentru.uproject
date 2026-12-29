@@ -1,0 +1,12 @@
+{
+  "FileVersion": 3,
+  "EngineAssociation": "5.9",
+  "Category": "Games",
+  "Description": "Craiova Centru - prototip pietonal, Piata Mihai Viteazul",
+  "Modules": [
+    { "Name": "CraiovaCentru", "Type": "Runtime", "LoadingPhase": "Default" }
+  ],
+  "Plugins": [
+    { "Name": "ProceduralMeshComponent", "Enabled": true }
+  ]
+}

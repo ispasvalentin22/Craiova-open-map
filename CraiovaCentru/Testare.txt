@@ -1,0 +1,28 @@
+﻿CRAIOVA CENTRU   /   PIAȚA MIHAI VITEAZUL
+Pilot 0.1.0   •   Test pe Windows x64
+
+Extrage complet arhiva CraiovaCentru-Win64.zip. În folderul Windows,
+deschide CraiovaCentru.exe de lângă acest fișier. Păstrează subfolderele
+Engine și CraiovaCentru împreună cu executabilul. Nu ai nevoie de Unreal
+Editor sau Visual Studio. Dacă lipsesc componente de rulare, verifică
+dacă pachetul include Engine\Extras\Redist\en-us\UEPrereqSetup_x64.exe.
+
+UN TUR DE DOUĂ MINUTE
+
+1. Apasă F și urmărește câte cadre pe secundă (FPS) ai în piață.
+   Mergi cu W A S D, privește în jur cu mouse-ul și testează coliziunile
+   lângă o clădire. Shift stânga pentru alergare, Space pentru salt.
+2. Apasă pe rând 1 pentru Palace, 2 pentru Prefectură și 3 pentru Mercur.
+   Apasă T pentru a trece de la zi la apus și înapoi.
+3. Apasă V pentru panoramă. Cu E urci și cu Q cobori. Apasă din nou V
+   ca să revii la sol. H ascunde sau afișează indicațiile. Esc închide jocul.
+
+CE NE AJUTĂ SĂ AFLĂM
+
+Trimite modelul plăcii video, rezoluția, FPS-ul din piață și cel din zbor.
+Pentru o problemă, indică reperul, tastele apăsate și ce s-a întâmplat.
+Adaugă o captură dacă poți. Setarea inițială este 1440 × 810 în fereastră,
+cu sincronizare verticală și o limită de 60 FPS.
+
+Date cartografice © contribuitorii OpenStreetMap (ODbL)
+https://www.openstreetmap.org/copyright

@@ -1,0 +1,26 @@
+# Unreal Engine
+/Binaries/
+/Build/
+/DerivedDataCache/
+/Intermediate/
+/Saved/
+/Plugins/*/Binaries/
+/Plugins/*/Intermediate/
+
+# Local packages
+/Rezultat/
+/*.zip
+/*.app/
+
+# Local editor and IDE files
+.DS_Store
+.vs/
+.idea/
+.vscode/
+*.xcworkspace/
+*.xcodeproj/
+*.sln
+*.slnx
+*.VC.db
+*.suo
+*.user

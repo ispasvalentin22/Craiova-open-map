@@ -1,0 +1,33 @@
+﻿CRAIOVA UNDERGROUND   /   CAREER 0.36   /   WINDOWS x64
+
+Extrage arhiva complet. Păstrează împreună CraiovaCentru.exe și folderele
+Engine și CraiovaCentru. Deschide CraiovaCentru.exe din acest folder.
+Jocul poate rula fără Unreal Editor și fără Visual Studio. Dacă Windows
+raportează că lipsesc componente Visual C++, găsești instalatorul x64 în
+Engine\Extras\Redist\en-us.
+
+COMENZI
+
+W A S D       Mers                 Mouse        Privește în jur
+Shift         Alergare             E            Urcă sau coboară din mașină
+G             Interacțiuni         Backspace    Abandonează activitatea
+M             Hartă                Clic dreapta Alege destinația pe hartă
+Tab           Comenzi              Esc          Pauză
+
+PRIMA PROBĂ   /   aproximativ 5 minute
+
+1. În Piața Mihai Viteazul, încearcă mersul, camera și harta.
+2. Pe un profil nou ai 300 lei. În explorare liberă, fără stele, apasă
+   Esc, apoi săgeata în jos de trei ori pentru Afaceri. Alege Curierul de
+   seară și confirmă de două ori cu Enter. Rămâi cu 60 lei.
+3. Revino în piață. Cu G începi „Plicul albastru”. Folosește G pentru
+   ridicarea plicului la Prefectură și pentru predarea lui la Mercur.
+   După livrare ai 240 lei. În Afaceri încasezi 40 lei de la firmă.
+4. Verifică soldul de 280 lei. Închide și redeschide jocul. Verifică
+   dacă s-au păstrat firma și soldul. Încearcă și o plimbare cu mașina.
+
+Pentru o problemă, notează locul, ce ai făcut înainte, rezultatul și
+modelul plăcii video. Include o captură dacă problema e vizuală.
+
+Date cartografice © contribuitorii OpenStreetMap (ODbL)
+https://www.openstreetmap.org/copyright

@@ -1,0 +1,72 @@
+﻿CRAIOVA UNDERGROUND   /   CAREER 0.36   /   WINDOWS x64
+Kit pentru persoana care compilează jocul
+
+Acest kit conține sursele C++, harta și resursele proiectului Unreal.
+Executabilul și arhiva pentru jucători se creează pe un PC Windows.
+
+1. PREGĂTEȘTE PC-UL
+
+• Folosește Windows 11 x64 actualizat. Instalează Unreal Engine 5.9 pentru
+  Windows din Epic Games Launcher. Lasă active componentele de bază.
+• Pentru Visual Studio 2022 actualizat la 17.14, poți importa fișierul
+  Unreal-2022.vsconfig din acest folder în Visual Studio Installer.
+  Dacă alegi manual, selectează „Game development with C++”, MSVC v143
+  x64/x86 din seria 14.44, minimum 14.44.35211, și Windows 11 SDK 10.0.26100.0.
+• După instalare, păstrează spațiu liber pentru compilare, resursele
+  intermediare și arhive. Recomandăm o rezervă de 30 GB pe SSD.
+• Pentru testul în joc ai nevoie de drivere video actualizate și de o
+  placă video compatibilă cu Unreal Engine 5.9.
+
+2. CREEAZĂ BUILDUL
+
+• Extrage întregul kit într-o cale scurtă, de exemplu C:\CRV.
+  Lasă Unelte\Proiect.zip intact. Scriptul verifică și extrage sursele.
+• Închide jocul și editorul. Dă dublu clic pe Compileaza-Win64.bat.
+  Dacă scriptul cere calea motorului, indică folderul care conține Engine.
+  Poți da calea și din Command Prompt, în folderul cu lansatorul.
+
+      Compileaza-Win64.bat "D:\Epic Games\UE_5.9"
+
+• Scriptul folosește Python inclus în Unreal. Compilează întâi modulul
+  editorului, apoi jocul în configurația Win64 Shipping. La prima rulare
+  Unreal poate petrece mult timp compilând shaderele.
+• Fiecare încercare folosește un folder nou în Rezultate. Vei găsi acolo
+  proiectul extras, Compilare.log, jocul și, după verificări, arhiva finală.
+
+3. VERIFICĂ ȘI TRIMITE
+
+• La întrebarea despre testul automat, scrie d și apasă Enter pe un PC
+  cu placă video. Pe un server fără interfață grafică, apasă Enter ca
+  să sari peste probă. Verificarea fișierelor se face în ambele cazuri.
+• Proba opțională extrage ZIP-ul într-un folder nou, pornește jocul fără
+  fereastră și verifică misiunea, bonusul firmei, două salvări și șase
+  capturi. Folosește un profil temporar și se oprește după cel mult
+  7 minute. Calea jurnalului verificare.log apare în consolă.
+• Verifică și lansatorul normal. Extrage arhiva finală separat, pornește
+  Craiova036\CraiovaCentru.exe și urmează pașii din Cum-joci.txt.
+• După testare, pentru jucători este suficient un singur fișier.
+
+      Rezultate\<rulare>\Craiova-Underground-0.36-Win64.zip
+
+  Fișierul .sha256 de lângă arhivă permite verificarea opțională a
+  transferului. Păstrează kitul cu surse și folderul de lucru separat.
+
+DACĂ APARE O EROARE
+
+• Dacă lipsește Unreal, verifică versiunea și calea UE_5.9, apoi instalarea
+  din Epic Games Launcher. Dacă lipsește Python din motor, lansatorul poate
+  folosi și Python 3.9 sau mai nou instalat cu py.exe.
+• La erori MSVC sau SDK, verifică în Visual Studio Installer componentele
+  de la pasul 1. Pentru căi prea lungi, extrage kitul în C:\CRV.
+• Pentru diagnostic, copiază prima eroare și liniile din jurul ei din
+  Compilare.log. Elimină numele de utilizator și căile private dacă trimiți
+  extrasul altcuiva. La o eroare în test, verifică și verificare.log.
+• Dacă încerci din nou, fiecare rulare începe cu sursele originale 0.36.
+  Păstrează separat orice modificări făcute manual în proiectul extras.
+
+Proiectul din Unelte\Proiect.zip păstrează și vechiul Windows.bat pentru
+dezvoltare. Pentru versiunea Shipping folosește Compileaza-Win64.bat.
+Buildul Windows necesită validare pe PC. Kitul a fost pregătit pe macOS.
+
+Date cartografice © contribuitorii OpenStreetMap (ODbL)
+https://www.openstreetmap.org/copyright

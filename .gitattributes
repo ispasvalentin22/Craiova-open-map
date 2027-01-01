@@ -1,0 +1,7 @@
+Kit-Win64/Kit.zip.* binary
+*.png binary
+*.bat text eol=crlf
+README.md text eol=lf
+*.sha256 text eol=lf
+Ghid/*.txt text eol=crlf
+Ghid/*.vsconfig text eol=crlf
